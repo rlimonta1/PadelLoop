@@ -353,7 +353,7 @@ const TRANSLATIONS = {
       subtitle:
         'Installiamo i punti di raccolta a doppio scomparto direttamente a bordo campo, gestiamo i ritiri periodici e certifichiamo l’impatto ambientale del tuo centro.',
       planBadge: 'PROGRAMMA PARTNER ALL-INCLUSIVE',
-      planPrice: '€49',
+      planPrice: '€39',
       planPeriod: '/ mese per circolo',
       features: [
         'Bidoni PadelLoop a doppio scomparto personalizzati',
@@ -600,7 +600,7 @@ const TRANSLATIONS = {
       subtitle:
         'We install dual-compartment collection bins right court-side, schedule regular pickups, and certify your facility’s environmental impact.',
       planBadge: 'ALL-INCLUSIVE PARTNER PROGRAM',
-      planPrice: '€49',
+      planPrice: '€39',
       planPeriod: '/ month per club',
       features: [
         'Custom PadelLoop dual-compartment collection bins',
