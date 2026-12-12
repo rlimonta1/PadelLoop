@@ -905,7 +905,7 @@ export default function App() {
   const [justAddedId, setJustAddedId] = useState(null);
 
   // Carrello
-  const [cart, setCart] = useState([{ productId: 'eco-pack3', quantity: 1 }]);
+  const [cart, setCart] = useState([]);
   const [cartOpen, setCartOpen] = useState(false);
   const [promoInput, setPromoInput] = useState('');
   const [appliedPromo, setAppliedPromo] = useState(null);
