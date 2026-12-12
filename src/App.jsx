@@ -21,21 +21,20 @@ import {
  * ============================================================================
  */
 const ASSETS = {
-  heroBg: '/hero.jpg',
-  logoPadelLoop: '/logo-padelloop.png',
-  logoReBounce: '/logo-rebounce.png',
-  binPhoto: '/cestino.jpg',
+  heroBg: '/hero.jpg.jpg',
+  logoPadelLoop: '/logo-padelloop.png.png',
+  logoReBounce: '/logo-rebounce.png.png',
+  binPhoto: '/cestino.jpg.jpg',
   products: {
-    'eco-single': '/eco-single.jpg',
-    'pro-single': '/pro-single.jpg',
-    'eco-pack3': '/eco-pack3.jpg',
-    'pro-pack3': '/pro-pack3.jpg',
-    'discovery-4': '/mix-bundle.jpg',
-    'eco-box12': '/eco-box12.jpg',
-    'pro-box12': '/pro-box12.jpg'
+    'eco-single': '/eco-single.jpg.jpg',
+    'pro-single': '/pro-single.jpg.jpg',
+    'eco-pack3': '/eco-pack3.jpg.jpg',
+    'pro-pack3': '/pro-pack3.jpg.jpg',
+    'discovery-4': '/mix-bundle.jpg.jpg',
+    'eco-box12': '/eco-box12.jpg.jpg',
+    'pro-box12': '/pro-box12.jpg.jpg'
   }
 };
-
 /**
  * ============================================================================
  * 2. CATALOGO PRODOTTI PADEL LOOP (7 Referenze Complete)
