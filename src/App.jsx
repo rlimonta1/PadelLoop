@@ -1213,14 +1213,14 @@ export default function App() {
               transformOrigin: 'center center'
             }}
           >
-            <SmartImage
-              src={ASSETS.heroBg}
-              alt="PadelLoop circular padel court"
-              loading="eager"
-              fallbackLabel="PadelLoop Circular Padel Court"
-              containerClassName="w-full h-full"
-              className="w-full h-full object-cover object-center"
-            />
+          <img
+  src={ASSETS.heroBg}
+  alt="PadelLoop circular padel court"
+  loading="eager"
+  fetchPriority="high"
+  decoding="sync"
+  className="w-full h-full object-cover object-center"
+/>
             <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-transparent to-black/45 pointer-events-none" />
           </div>
 
