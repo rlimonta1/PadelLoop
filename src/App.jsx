@@ -21,18 +21,18 @@ import {
  * ============================================================================
  */
 const ASSETS = {
-  heroBg: 'https://i.postimg.cc/85mrPNQ7/Hero-Padel-Loop.jpg',
-  logoPadelLoop: 'https://i.postimg.cc/sgWdh262/Logo-Padel-Loop-bianco.png',
-  logoReBounce: 'https://i.postimg.cc/3xG5vwLV/Logo-Re-Bounce-bianco.png',
-  binPhoto: 'https://i.postimg.cc/jj6pMFYh/Cestino-Padel-Loop.jpg',
+  heroBg: '/hero.jpg',
+  logoPadelLoop: '/logo-padelloop.png',
+  logoReBounce: '/logo-rebounce.png',
+  binPhoto: '/cestino.jpg',
   products: {
-    'eco-single': 'https://i.postimg.cc/4NmTXPpX/Padel-Loop-Eco.jpg',
-    'pro-single': 'https://i.postimg.cc/fTJhMCYw/Padel-Loop-Pro.jpg',
-    'eco-pack3': 'https://i.postimg.cc/Kc92Xw3Z/3Tube-Eco.jpg',
-    'pro-pack3': 'https://i.postimg.cc/wT7d92LZ/3Tube-Pro.jpg',
-    'discovery-4': 'https://i.postimg.cc/zXV1q7Tm/Mix-Bundle.jpg',
-    'eco-box12': 'https://i.postimg.cc/tRrj0wZ2/Padel-Loop-Eco-BOX12.jpg',
-    'pro-box12': 'https://i.postimg.cc/qMzdpw2d/Padel-Loop-Pro-BOX12.jpg'
+    'eco-single': '/eco-single.jpg',
+    'pro-single': '/pro-single.jpg',
+    'eco-pack3': '/eco-pack3.jpg',
+    'pro-pack3': '/pro-pack3.jpg',
+    'discovery-4': '/mix-bundle.jpg',
+    'eco-box12': '/eco-box12.jpg',
+    'pro-box12': '/pro-box12.jpg'
   }
 };
 
@@ -745,7 +745,7 @@ const SmartImage = ({
   alt,
   className = '',
   containerClassName = '',
-  loading = 'lazy',
+  loading = 'eager',
   fallbackLabel = ''
 }) => {
   const [attempt, setAttempt] = useState(0);
