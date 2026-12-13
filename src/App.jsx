@@ -47,7 +47,7 @@ const PRODUCTS = [
     type: 'single',
     isPack: false,
     tubesCount: 1,
-    price: 4.9,
+    price: 3.99,
     badge: { it: '76% Meno CO₂', en: '76% Less CO₂' },
     name: {
       it: 'PadelLoop ECO — Tubo Singolo (3 palline)',
@@ -97,7 +97,7 @@ const PRODUCTS = [
     type: 'pack',
     isPack: true,
     tubesCount: 3,
-    price: 14.5,
+    price: 11.5,
     badge: { it: 'Scelta Club & Allenamento', en: 'Club & Training Choice' },
     name: {
       it: 'PadelLoop ECO — Pack 3 Tubi (9 palline)',
@@ -147,7 +147,7 @@ const PRODUCTS = [
     type: 'bundle',
     isPack: true,
     tubesCount: 4,
-    price: 21.9,
+    price: 19.9,
     badge: { it: 'Prova Entrambe le Linee', en: 'Try Both Lines' },
     name: {
       it: 'Discovery Bundle — 4 Tubi (2 PRO + 2 ECO)',
@@ -172,7 +172,7 @@ const PRODUCTS = [
     type: 'bundle',
     isPack: true,
     tubesCount: 12,
-    price: 54.0,
+    price: 42.9,
     badge: { it: 'Spedizione Gratuita', en: 'Free Shipping' },
     name: {
       it: 'PadelLoop ECO — Box 12 Tubi (36 palline)',
@@ -197,7 +197,7 @@ const PRODUCTS = [
     type: 'bundle',
     isPack: true,
     tubesCount: 12,
-    price: 74.0,
+    price: 73.9,
     badge: { it: 'Spedizione Gratuita', en: 'Free Shipping' },
     name: {
       it: 'PadelLoop PRO — Box 12 Tubi (36 palline)',
