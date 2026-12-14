@@ -287,7 +287,7 @@ const TRANSLATIONS = {
       added: 'Aggiunto!',
       qrNoteTitle: 'Hai scansionato il QR sul bidone PadelLoop al circolo?',
       qrNoteDesc:
-        'Sblocca il codice LOOP50 per ottenere il 50% di sconto sul tuo primo Multi-Pack o Box.',
+        'Sblocca il codice LOOP30 per ottenere il 30% di sconto sul tuo primo Multi-Pack o Box.',
       reviewsEyebrow: 'ESEMPI ILLUSTRATIVI',
       reviewsTitle: 'Feedback dal campo (Esempi)',
       reviewsDisclaimer:
@@ -422,8 +422,8 @@ const TRANSLATIONS = {
           a: 'Sì. Ogni lotto viene testato in laboratorio secondo gli standard ufficiali di rimbalzo, peso e pressione interna prima del confezionamento in tubi rPET.'
         },
         {
-          q: 'Come funziona lo sconto del 50% con il codice QR del bidone?',
-          a: 'Quando depositi le tue palline usate in un raccoglitore PadelLoop al circolo, puoi scansionare il QR code sul bidone per ottenere il codice promozionale LOOP50, valido per il 50% di sconto su un Multi-Pack o Box.'
+          q: 'Come funziona lo sconto del 30% con il codice QR del bidone?',
+          a: 'Quando depositi le tue palline usate in un raccoglitore PadelLoop al circolo, puoi scansionare il QR code sul bidone per ottenere il codice promozionale LOOP30, valido per il 30% di sconto su un Multi-Pack o Box.'
         },
         {
           q: 'A quanto ammontano le spese di spedizione?',
@@ -448,12 +448,12 @@ const TRANSLATIONS = {
     },
     qrModal: {
       badge: 'PREMIO RICICLO AL CIRCOLO',
-      title: 'Sblocca il tuo 50% di sconto.',
-      desc: 'Inserisci la tua email per attivare il codice LOOP50 da usare subito nel carrello su qualsiasi Multi-Pack o Box.',
+      title: 'Sblocca il tuo 30% di sconto.',
+      desc: 'Inserisci la tua email per attivare il codice LOOP30 da usare subito nel carrello su qualsiasi Multi-Pack o Box.',
       placeholder: 'nome@email.it',
-      cta: 'Sblocca Codice LOOP50',
+      cta: 'Sblocca Codice LOOP30',
       unlockedTitle: 'Codice sbloccato!',
-      unlockedDesc: 'Applica questo codice nel carrello per ricevere il 50% di sconto su un Pack o Box:',
+      unlockedDesc: 'Applica questo codice nel carrello per ricevere il 30% di sconto su un Pack o Box:',
       copyBtn: 'Copia',
       copiedBtn: 'Copiato!'
     },
@@ -463,13 +463,13 @@ const TRANSLATIONS = {
       emptyCta: 'Esplora lo Shop',
       freeShipMissing: 'Aggiungi {amount} per la spedizione gratuita',
       freeShipUnlocked: 'Hai sbloccato la spedizione gratuita!',
-      promoLabel: 'Codice promozionale (es. LOOP50)',
+      promoLabel: 'Codice promozionale (es. LOOP30)',
       promoApply: 'Applica',
-      promoApplied: 'Codice LOOP50 applicato (-50% su un Pack/Box)!',
-      promoOnlyPacks: 'Il codice LOOP50 è valido solo sui Multi-Pack (3+ tubi) e Box.',
-      promoInvalid: 'Codice non valido. Prova con LOOP50.',
+      promoApplied: 'Codice LOOP30 applicato (-30% su un Pack/Box)!',
+      promoOnlyPacks: 'Il codice LOOP30 è valido solo sui Multi-Pack (3+ tubi) e Box.',
+      promoInvalid: 'Codice non valido. Prova con LOOP30.',
       subtotal: 'Subtotale',
-      discount: 'Sconto LOOP50',
+      discount: 'Sconto LOOP30',
       shipping: 'Spedizione',
       shippingFree: 'Gratuita',
       total: 'Totale',
@@ -534,7 +534,7 @@ const TRANSLATIONS = {
       added: 'Added!',
       qrNoteTitle: 'Scanned the QR code on a PadelLoop court-side bin?',
       qrNoteDesc:
-        'Unlock promo code LOOP50 to get 50% off your first Multi-Pack or 12-Tube Box.',
+        'Unlock promo code LOOP30 to get 30% off your first Multi-Pack or 12-Tube Box.',
       reviewsEyebrow: 'ILLUSTRATIVE EXAMPLES',
       reviewsTitle: 'Court Feedback (Sample Placeholders)',
       reviewsDisclaimer:
@@ -669,8 +669,8 @@ const TRANSLATIONS = {
           a: 'Yes. Every batch is lab-tested to meet official standards for bounce, weight, and internal pressure before being sealed in rPET tubes.'
         },
         {
-          q: 'How does the 50% QR bin discount work?',
-          a: 'When you drop used balls into a PadelLoop court-side bin, scan the QR code on the bin to unlock promo code LOOP50, valid for 50% off any Multi-Pack or 12-Tube Box.'
+          q: 'How does the 30% QR bin discount work?',
+          a: 'When you drop used balls into a PadelLoop court-side bin, scan the QR code on the bin to unlock promo code LOOP30, valid for 30% off any Multi-Pack or 12-Tube Box.'
         },
         {
           q: 'How much does shipping cost?',
@@ -695,12 +695,12 @@ const TRANSLATIONS = {
     },
     qrModal: {
       badge: 'COURT-SIDE RECYCLING REWARD',
-      title: 'Unlock your 50% discount.',
-      desc: 'Enter your email to activate promo code LOOP50 and apply it at checkout on any Multi-Pack or Box.',
+      title: 'Unlock your 30% discount.',
+      desc: 'Enter your email to activate promo code LOOP30 and apply it at checkout on any Multi-Pack or Box.',
       placeholder: 'name@email.com',
-      cta: 'Unlock Code LOOP50',
+      cta: 'Unlock Code LOOP30',
       unlockedTitle: 'Code unlocked!',
-      unlockedDesc: 'Apply this code in your cart to get 50% off a Multi-Pack or Box:',
+      unlockedDesc: 'Apply this code in your cart to get 30% off a Multi-Pack or Box:',
       copyBtn: 'Copy',
       copiedBtn: 'Copied!'
     },
@@ -710,13 +710,13 @@ const TRANSLATIONS = {
       emptyCta: 'Explore Shop',
       freeShipMissing: 'Add {amount} more for free shipping',
       freeShipUnlocked: 'You unlocked free shipping!',
-      promoLabel: 'Promo code (e.g. LOOP50)',
+      promoLabel: 'Promo code (e.g. LOOP30)',
       promoApply: 'Apply',
-      promoApplied: 'Code LOOP50 applied (-50% on one Pack/Box)!',
-      promoOnlyPacks: 'Promo code LOOP50 is valid only on Multi-Packs (3+ tubes) and Boxes.',
-      promoInvalid: 'Invalid promo code. Try LOOP50.',
+      promoApplied: 'Code LOOP30 applied (-30% on one Pack/Box)!',
+      promoOnlyPacks: 'Promo code LOOP30 is valid only on Multi-Packs (3+ tubes) and Boxes.',
+      promoInvalid: 'Invalid promo code. Try LOOP30.',
       subtotal: 'Subtotal',
-      discount: 'LOOP50 Discount',
+      discount: 'LOOP30 Discount',
       shipping: 'Shipping',
       shippingFree: 'Free',
       total: 'Total',
@@ -1001,7 +1001,7 @@ export default function App() {
     const eligiblePacks = items.filter((item) => item.isPack);
     let discountAmount = 0;
 
-    if (appliedPromo === 'LOOP50' && eligiblePacks.length > 0) {
+    if (appliedPromo === 'LOOP30' && eligiblePacks.length > 0) {
       discountAmount = eligiblePacks[0].price * 0.5;
     }
 
@@ -1059,7 +1059,7 @@ export default function App() {
   const handleApplyPromo = (e) => {
     e.preventDefault();
     const code = promoInput.trim().toUpperCase();
-    if (code !== 'LOOP50') {
+    if (code !== 'LOOP30') {
       setAppliedPromo(null);
       setPromoMessage({ type: 'error', text: t.cart.promoInvalid });
       return;
@@ -1069,7 +1069,7 @@ export default function App() {
       setPromoMessage({ type: 'warning', text: t.cart.promoOnlyPacks });
       return;
     }
-    setAppliedPromo('LOOP50');
+    setAppliedPromo('LOOP30');
     setPromoMessage({ type: 'success', text: t.cart.promoApplied });
   };
 
@@ -2164,12 +2164,12 @@ export default function App() {
                 <p className="text-sm text-[#132A21]/75">{t.qrModal.unlockedDesc}</p>
                 <div className="bg-[#ECEAE2] border border-dashed border-[#132A21]/30 rounded-2xl p-4 flex items-center justify-between">
                   <span className="font-mono font-extrabold text-lg tracking-wider text-[#132A21]">
-                    LOOP50
+                    LOOP30
                   </span>
                   <button
                     onClick={() => {
-                      navigator.clipboard?.writeText('LOOP50');
-                      setPromoInput('LOOP50');
+                      navigator.clipboard?.writeText('LOOP30');
+                      setPromoInput('LOOP30');
                       setQrCopied(true);
                       setTimeout(() => setQrCopied(false), 2000);
                     }}
@@ -2378,7 +2378,7 @@ export default function App() {
                         type="text"
                         value={promoInput}
                         onChange={(e) => setPromoInput(e.target.value)}
-                        placeholder="LOOP50"
+                        placeholder="LOOP30"
                         className="flex-1 px-3.5 py-2.5 rounded-xl bg-[#ECEAE2] border border-[#132A21]/15 text-xs font-mono uppercase focus:outline-none"
                       />
                       <button
